@@ -58,7 +58,8 @@ SLACK_BOT_ACCESS_TOKEN=<GET THIS FROM SLACK>
 Run the server
 `npm start`
 
-setup ngrok
+Setup ngrok (look it up)
+
 `./ngrok http 8080` from wherever ngrok is...
 
 If ngrok url is `https://24392a0c.ngrok.io`:
