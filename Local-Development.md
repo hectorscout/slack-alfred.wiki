@@ -1,5 +1,5 @@
 
-# Getting Started with local development
+# Getting Started With Local Development
 
 ## Postgres
 
