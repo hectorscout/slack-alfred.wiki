@@ -1,6 +1,3 @@
-
-# Getting Started With Local Development
-
 ## Postgres
 
 Install and start PostgreSQL
