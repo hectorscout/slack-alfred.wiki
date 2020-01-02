@@ -1,6 +1,4 @@
-## [Setup Your Slack App]()
-
-Creating a Slack app (probably want to do this in a testing workspace for developmen)
+Creating a Slack app (probably want to do this in a testing workspace for development)
 
 For any of the urls below replace `<url-base>` with whatever your target url is. Probably something like `https://24392a0c.ngrok.io` for local dev using [ngrok](https://github.com/hectorscout/slack-alfred/wiki/Local-Development#running) or `https://some-alfred-app.herokuapp.com` for production using Heroku.
 
