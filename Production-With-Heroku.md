@@ -43,7 +43,7 @@ the `.env` for development.
 
 Add `SLACK_BOT_ACCESS_TOKEN` and `SLACK_SIGNING_SECRET` with the appropriate values from your slack app.
 
-# Deploying to Heroku
+## Deploying to Heroku
 
 - `heroku login`
 
