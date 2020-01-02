@@ -56,7 +56,7 @@ SLACK_BOT_ACCESS_TOKEN=<GET THIS FROM SLACK>
 ## Running
 
 Run the server
-`npm start`
+`npm run start:dev`
 
 Setup ngrok (look it up)
 
