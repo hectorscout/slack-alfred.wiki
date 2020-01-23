@@ -26,6 +26,8 @@ You can login to this instance with
 
 - `heroku pg:psql postgresql-something-00000 --app slack-alfred-something-unique`
 
+- Just `heroku pg:psql` seems to also be working. Maybe after the first time? or if you only have one? idk.
+
 To initialize the tables from the project root
 
 - `cat init.sql | heroku pg:psql postgresql-something-00000 --app slack-alfred-something-unique`
