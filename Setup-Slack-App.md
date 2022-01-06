@@ -2,7 +2,7 @@ Creating a Slack app (probably want to do this in a testing workspace for develo
 
 For any of the urls below replace `<url-base>` with whatever your target url is. Probably something like `https://24392a0c.ngrok.io` for local dev using [ngrok](https://github.com/hectorscout/slack-alfred/wiki/Local-Development#running) or `https://some-alfred-app.herokuapp.com` for production using Heroku.
 
-- Go to api.slack.com/apps and click `Create New App` (probably have to be signed in and stuff)
+- Go to [api.slack.com/apps](https://api.slack.com/apps) and click `Create New App` (probably have to be signed in and stuff)
 - Slash Commands
   - Create a slash command
   - Command: is whatever you want the command to be... (if you use something other than `/alfred` you'll need to modify [constants.js](https://github.com/hectorscout/slack-alfred/blob/master/src/constants.js). ([issue](https://github.com/hectorscout/slack-alfred/issues/7)))
